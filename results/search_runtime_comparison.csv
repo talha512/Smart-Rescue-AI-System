@@ -1,0 +1,4 @@
+Algorithm,Path Length,Path Cost,Nodes Expanded,Execution Time (ms)
+BFS,18,18,94,1.1108
+DFS,34,34,35,0.2307
+A*,18,18,94,0.7621

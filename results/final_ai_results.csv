@@ -1,0 +1,5 @@
+AI Model,Performance,Testing Status
+KNN Classification,84.29% Accuracy,Successful
+KNN Regression,"MAE: 7.45, MSE: 86.90",Successful
+K-Means Clustering,Predicted Cluster: 0,Successful
+Artificial Neural Network,Predicted Class: 0,Successful

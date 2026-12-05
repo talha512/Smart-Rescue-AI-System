@@ -1,0 +1,4 @@
+Metric,Without AI,With AI
+Path Length,4,10
+Path Cost,8,10
+Nodes Expanded,14,28

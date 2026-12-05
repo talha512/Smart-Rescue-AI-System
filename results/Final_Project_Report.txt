@@ -1,0 +1,36 @@
+
+SMART RESCUE SYSTEM
+FINAL PROJECT REPORT
+====================
+
+1. PROJECT INFORMATION
+Project Name: Smart Rescue System
+
+2. DATASET INFORMATION
+Total Records: 350
+Total Features: 8
+
+3. AI MODELS
+1. KNN Classification
+2. KNN Regression
+3. K-Means Clustering
+4. Artificial Neural Network
+
+4. MODEL PERFORMANCE
+KNN Classification Accuracy: 84.29%
+KNN Test Accuracy: 77.14%
+KNN Regression MAE: 7.45
+KNN Regression MSE: 86.90
+
+5. SAVED GRAPHS
+1. model_testing_results.png
+2. model_accuracy.png
+3. regression_performance.png
+4. ann_accuracy.png
+5. ann_loss.png
+
+6. RESULTS FILE
+final_ai_results.csv
+
+====================
+END OF REPORT

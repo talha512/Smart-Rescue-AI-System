@@ -1,0 +1,5 @@
+Metric,Normal A*,AI-Based A*
+Total Experiments,10.0,10.0
+Successful Routes,9.0,9.0
+Average Nodes Expanded,85.11,84.11
+Average Path Cost,18.0,18.0

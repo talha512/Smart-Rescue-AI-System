@@ -1,0 +1,11 @@
+Run,Layout,Normal Success,Normal Path Cost,Normal Nodes,AI Success,AI Path Cost,AI Nodes
+1,1,True,18.0,54,True,18.0,53
+2,1,True,18.0,87,True,18.0,86
+3,1,True,18.0,87,True,18.0,86
+4,1,True,18.0,86,True,18.0,85
+5,2,True,18.0,92,True,18.0,91
+6,2,True,18.0,92,True,18.0,91
+7,2,True,18.0,92,True,18.0,91
+8,3,True,18.0,90,True,18.0,89
+9,3,True,18.0,86,True,18.0,85
+10,3,False,inf,50,False,inf,50
